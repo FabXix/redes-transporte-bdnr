@@ -1,0 +1,6 @@
+id,tipo,id_local
+1,Tren Ligero,TL-001
+2,Macrobus,MB-001
+3,Camion Urbano,CU-001
+4,Camion Suburbano,CS-001
+5,Taxi,TX-001

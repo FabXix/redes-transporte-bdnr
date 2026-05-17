@@ -1,0 +1,12 @@
+{
+  "nombre": "String", 
+  "zona": "String (ej: Plaza del sol)",
+  "tipo": "String (ej: Parada tipo A (Camiones))",
+  "precio": "double",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": "[-103.4, 20.6] arreglo de coordenadas [longitud, latitud]"
+  },
+  "medios": 
+  ["ObjectIDs de medios de transporte (ej: camion1, camion2, taxi1)"]
+}

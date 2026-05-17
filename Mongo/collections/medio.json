@@ -1,0 +1,5 @@
+{
+  "tipo": "String (ej: Camión, Taxi, Metro)",
+  "id_local": "String (ej: EDF-123)",
+  "rutas": ["ObjectIDs de rutas disponibles"]
+}

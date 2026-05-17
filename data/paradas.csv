@@ -1,0 +1,31 @@
+id,nombre,zona,tipo,precio,latitud,longitud
+1,Periferico Norte,Zapopan Norte,Tren Ligero,9.50,20.7253,-103.3789
+2,Avila Camacho,Zapopan,Tren Ligero,9.50,20.7101,-103.3701
+3,Federalismo Norte,Guadalajara Norte,Tren Ligero,9.50,20.6989,-103.3620
+4,Santuario,Centro Historico,Tren Ligero,9.50,20.6890,-103.3554
+5,Juarez,Centro Historico,Tren Ligero,9.50,20.6780,-103.3500
+6,San Juan de Dios,Centro Historico,Tren Ligero,9.50,20.6740,-103.3380
+7,Oblatos,Guadalajara Este,Tren Ligero,9.50,20.6720,-103.3280
+8,Independencia Sur,Guadalajara Este,Tren Ligero,9.50,20.6680,-103.3150
+9,Periferico Sur,Tlaquepaque,Tren Ligero,9.50,20.6500,-103.3089
+10,Auditorio,Zapopan Oriente,Tren Ligero,9.50,20.7012,-103.3860
+11,Plaza del Sol,Guadalajara Sur,Tren Ligero,9.50,20.6561,-103.3780
+12,San Jacinto,Guadalajara Sur,Tren Ligero,9.50,20.6541,-103.3650
+13,Mercado Libertad,Centro Historico,Tren Ligero,9.50,20.6680,-103.3380
+14,Terminal Sur Macrobus,Tlaquepaque,Macrobus,9.50,20.6400,-103.3200
+15,Las Torres,Guadalajara Sur,Macrobus,9.50,20.6550,-103.3500
+16,Lopez Mateos,Guadalajara Sur,Macrobus,9.50,20.6600,-103.3600
+17,Glorieta Chapalita,Chapalita,Macrobus,9.50,20.6700,-103.3800
+18,Terminal Norte Macrobus,Zapopan,Macrobus,9.50,20.7100,-103.3900
+19,Central Vieja,Centro Historico,Camion Urbano,9.50,20.6630,-103.3480
+20,Plaza Tapatia,Centro Historico,Camion Urbano,9.50,20.6700,-103.3350
+21,Universidad de Guadalajara,Guadalajara Oriente,Camion Urbano,9.50,20.6583,-103.3197
+22,Tonala Centro,Tonala,Camion Urbano,9.50,20.6230,-103.2350
+23,Tlajomulco Centro,Tlajomulco,Camion Suburbano,15.00,20.5000,-103.4500
+24,Providencia,Providencia,Camion Urbano,9.50,20.6900,-103.3850
+25,Patria,Zapopan,Camion Urbano,9.50,20.7150,-103.3950
+26,Calzada Independencia,Centro Historico,Camion Urbano,9.50,20.6650,-103.3320
+27,Lazaro Cardenas,Guadalajara Norte,Camion Urbano,9.50,20.6820,-103.3400
+28,San Pedrito,Tlaquepaque,Camion Suburbano,15.00,20.6380,-103.3100
+29,Tlaquepaque Centro,Tlaquepaque,Camion Urbano,9.50,20.6441,-103.3114
+30,Zapopan Centro,Zapopan,Camion Urbano,9.50,20.7201,-103.3990

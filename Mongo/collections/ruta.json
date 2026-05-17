@@ -1,0 +1,14 @@
+{
+  "nombre": "String (Ej: Ruta a Plaza del Sol)",
+  "zona_destino": "String (Ej: Ruta a Plaza del Sol)",
+  "paradas":[{
+      "id_parada": "ObjectID (ID de la parada, ej: parada1)",
+      "orden": "int (Orden de la parada en la ruta, ej: 1)",
+      "tiempo_estimado": "timestamp (Hora en la que pasa por la parada)"
+    },{
+      "id_parada": "ObjectID (ID de la parada, ej: parada2)",
+      "tiempo_estimado": "timestamp (Hora en la que pasa por la parada)",
+      "orden": "int (Orden de la parada en la ruta, ej: 1)"
+  }
+  ]
+}
