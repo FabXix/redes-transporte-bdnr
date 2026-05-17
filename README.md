@@ -1,4 +1,4 @@
-````md
+
 # Plataforma de Análisis de Redes de Transporte — ZMG
 
 Sistema de análisis del transporte público en la Zona Metropolitana de Guadalajara orientado a agencias gubernamentales y administradores del transporte.
@@ -250,4 +250,4 @@ Agregar link del video aquí.
 Agregar link del repositorio aquí.
 
 ```
-```
+
